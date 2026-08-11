@@ -2,26 +2,58 @@
 <html lang="pt-PT">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1565C0">
   <title>Entrega de Trabalhos · Prof. Cavaco</title>
   <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbxPIQdEKgnUB-2S5rvdmDjcyJCblMdHNhRYEU7vLfnrzmA-_B3CE5xKaD30jVN5-7ya2w/exec">
   <link rel="canonical" href="https://script.google.com/macros/s/AKfycbxPIQdEKgnUB-2S5rvdmDjcyJCblMdHNhRYEU7vLfnrzmA-_B3CE5xKaD30jVN5-7ya2w/exec">
   <style>
-    body{font-family:Arial,Helvetica,sans-serif;background:#EAF4FD;color:#12263A;
-         display:flex;min-height:100vh;margin:0;align-items:center;justify-content:center;text-align:center;padding:1rem;}
-    .cartao{background:#fff;border:1px solid #C5DEF5;border-radius:16px;padding:2rem 1.5rem;max-width:420px;
-            box-shadow:0 2px 8px rgba(13,71,161,.08);}
-    h1{color:#0D47A1;font-size:1.3rem;margin:0 0 .5rem;}
-    p{color:#5a7a99;margin:.4rem 0 1.2rem;}
-    a.botao{display:inline-block;background:#1565C0;color:#fff;text-decoration:none;
-            padding:.8rem 1.4rem;border-radius:12px;font-weight:bold;}
+    :root{ --azul:#1565C0; --azul-escuro:#0D47A1; --papel:#EAF4FD; --linha:#C5DEF5; }
+    *{ box-sizing:border-box; -webkit-text-size-adjust:100%; }
+    html,body{ margin:0; }
+    body{
+      font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+      background:linear-gradient(160deg,#EDF4FA,#E6F1FB);
+      color:#12263A;
+      min-height:100vh; min-height:100dvh;
+      display:flex; align-items:center; justify-content:center;
+      padding:calc(1rem + env(safe-area-inset-top)) 1rem calc(1rem + env(safe-area-inset-bottom));
+      text-align:center;
+    }
+    .cartao{
+      background:#fff; border:1px solid var(--linha);
+      border-radius:clamp(14px,3vw,22px);
+      padding:clamp(1.4rem,5vw,2.4rem) clamp(1.2rem,4vw,2rem);
+      width:100%; max-width:440px;
+      box-shadow:0 4px 18px rgba(13,71,161,.10);
+    }
+    h1{ color:var(--azul-escuro); font-size:clamp(1.35rem,5vw,1.7rem); margin:0 0 .4rem; }
+    p{ color:#5a7a99; margin:.4rem 0 1.4rem; font-size:clamp(.95rem,3.5vw,1.05rem); line-height:1.5; }
+    .spinner{
+      width:34px; height:34px; margin:0 auto 1.2rem;
+      border:4px solid var(--linha); border-top-color:var(--azul);
+      border-radius:50%; animation:roda .9s linear infinite;
+    }
+    @keyframes roda{ to{ transform:rotate(360deg); } }
+    a.botao{
+      display:inline-block; background:var(--azul); color:#fff; text-decoration:none;
+      padding:.9rem 1.6rem; border-radius:12px; font-weight:bold;
+      font-size:clamp(1rem,3.8vw,1.1rem);
+    }
+    a.botao:active{ background:var(--azul-escuro); }
+    @media (prefers-reduced-motion: reduce){ .spinner{ animation:none; } }
   </style>
 </head>
 <body>
-  <div class="cartao">
+  <main class="cartao">
+    <div class="spinner" aria-hidden="true"></div>
     <h1>Entrega de Trabalhos</h1>
     <p>Geografia · Prof. Cavaco<br>A abrir a página de entrega…</p>
     <a class="botao" href="https://script.google.com/macros/s/AKfycbxPIQdEKgnUB-2S5rvdmDjcyJCblMdHNhRYEU7vLfnrzmA-_B3CE5xKaD30jVN5-7ya2w/exec">Entrar</a>
-  </div>
+  </main>
+  <script>
+    // Reencaminhamento fiável (replace evita ciclo ao voltar atrás).
+    window.location.replace("https://script.google.com/macros/s/AKfycbxPIQdEKgnUB-2S5rvdmDjcyJCblMdHNhRYEU7vLfnrzmA-_B3CE5xKaD30jVN5-7ya2w/exec");
+  </script>
 </body>
 </html>
